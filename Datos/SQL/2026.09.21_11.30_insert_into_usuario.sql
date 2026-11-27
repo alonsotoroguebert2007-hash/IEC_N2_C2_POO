@@ -5,3 +5,4 @@ VALUES
 ('Pedro Ramirez', 'pedro.ramirez@gmail.com', 998765432, 'Clave789', '2003-12-10', 15678901),
 ('Camila Torres', 'camila.torres@gmail.com', 976543210, 'Clave321', '2005-06-30', 19876543),
 ('Diego Soto', 'diego.soto@gmail.com', 965432187, 'Clave654', '2002-02-05', 17654321);
+

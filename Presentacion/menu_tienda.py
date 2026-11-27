@@ -2,7 +2,7 @@ import sys
 from Datos import nombre_app,version_app,main_menu
 from Presentacion.presentacion_tienda import mostrar_tienda, datos_tienda, eliminar_tienda
 
-def menu_principal():
+def menu_principal_tienda():
     print(f'{nombre_app} {version_app}')
     print('='*len(nombre_app) + "=" + '='*len(version_app))
 

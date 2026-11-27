@@ -6,5 +6,3 @@ VALUES
 ('Cyber Shop', 'ventas@cybershop.cl', 976543210, '2026-10-18 11:00:00', 'Activa'),
 ('Digital Zone', 'info@digitalzone.cl', 965432187, '2026-10-18 09:30:00', 'Activa');
 
-ALTER TABLE tienda
-ADD COLUMN habilitado BOOLEAN NOT NULL DEFAULT TRUE;

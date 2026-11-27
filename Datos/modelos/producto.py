@@ -1,5 +1,5 @@
 from Datos.conexion import base_datos
-from peewee import Model, AutoField, CharField, IntegerField
+from peewee import Model, AutoField, CharField, IntegerField, BooleanField
 
 database = base_datos()
 
@@ -16,6 +16,7 @@ class Producto(BaseModel):
     nombre = CharField(max_length=200, null=True)
     precio = IntegerField(null=True)
     stock = IntegerField(null=True)
+    habilitado = BooleanField()
 
     class Meta:
         table_name = 'producto'

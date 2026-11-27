@@ -1,11 +1,19 @@
 from Datos.conexion import base_datos
 from Datos.modelos.tienda import Tienda
-from Datos.auxiliar import mensaje_error_orm
+from auxiliares.auxiliar import mensaje_error_orm
 
 database = base_datos
 
-def listado_tienda():
+def listado_tienda_habilitadas():
     tienda = Tienda.select().where(Tienda.habilitado == True)
+    return tienda
+
+def listado_tienda_deshabilitadas():
+    tienda = Tienda.select().where(Tienda.habilitado == False)
+    return tienda
+
+def listado_tienda():
+    tienda = Tienda.select()
     return tienda
 
 def guardar_tienda(tienda: Tienda):

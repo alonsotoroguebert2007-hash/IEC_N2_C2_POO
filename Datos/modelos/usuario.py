@@ -1,5 +1,5 @@
 from Datos.conexion import base_datos
-from peewee import Model, AutoField, CharField, IntegerField, DateField, CharField
+from peewee import Model, AutoField, CharField, IntegerField, DateField, CharField, BooleanField
 
 database = base_datos()
 
@@ -15,6 +15,8 @@ class Usuario(BaseModel):
     nombre = CharField(max_length=50)
     rut = IntegerField()
     telefono = IntegerField(null=True)
+    habilitado = BooleanField()
+    genero = IntegerField(null=False)
 
     class Meta:
         table_name = 'usuario'
